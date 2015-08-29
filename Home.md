@@ -1,6 +1,4 @@
-Welcome to the arctic-panther wiki!
-
-This project currently has one main section completed and one main sections planned:
+This project currently has one main section functional and one main sections planned:
 
 ##Pair Data Science
 This software helps a Meetup Organizer arrange an event called "Pair Data Science." Pair Data Science works as follows:
@@ -17,3 +15,20 @@ There is still a lot of room for improvement:
 * The current matching algorithm (GeogMatcher) only considers geography.
 * Unmatched users should be assigned to a group message with all other unmatched users
 * If there is an odd number of users, the odd user out should be assigned to a group of three
+
+##Data Scientist Skills Analyzer
+This software helps a data scientist assess their skills relative to other data scientists.  This information will be useful in making professional development decisions.  The roadmap is as follows:
+
+Implementing this solution requires many Data Science skills:
+
+###Engineering:
+* Requires building a data pipeline to inject, store, and transform data
+* Building a reporting system
+* Requires contributing to an open source project
+
+###Data Analysis:
+* Requires exploratory data analysis
+* Requires generating automated insights for reports
+
+###Subject Matter Expertise:
+* Requires an understanding of what insights are important to the end user
