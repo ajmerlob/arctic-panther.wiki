@@ -37,7 +37,8 @@ This software helps a data scientist assess their skills relative to other data 
 * Future: Discover useful insights to report
 
 ###Share:
-* Future: Build report that visualizes the users place in the universe of data scientists
+* Future: Build internal dashboard with results of exploratory data analysis
+* Future: Build user report that visualizes that user's place in the universe of data scientists
 * Future: Deliver 'insights' about how the user can advance in the field
 
 ###Expected Actions:
