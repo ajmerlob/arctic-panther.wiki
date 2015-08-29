@@ -1,6 +1,6 @@
 This project currently has one main section functional and one main sections planned:
 
-##Pair Data Science
+#Pair Data Science
 This software helps a Meetup Organizer arrange an event called "Pair Data Science." Pair Data Science works as follows:
 * Data scientists (or aspiring data scientists) opt-in on a weekly basis
 * Each opted-in user fills out a survey about their skills and preferences
@@ -16,9 +16,34 @@ There is still a lot of room for improvement:
 * Unmatched users should be assigned to a group message with all other unmatched users
 * If there is an odd number of users, the odd user out should be assigned to a group of three
 
-##Data Scientist Skills Analyzer
+#Data Scientist Skills Analyzer
 This software helps a data scientist assess their skills relative to other data scientists.  This information will be useful in making professional development decisions.  The roadmap is as follows:
 
+##Roadmap
+###Collect:
+* Pull data from existing SurveyMonkey survey on skills
+* Future: Update existing SurveyMonkey survey on skills
+* Future: Add a new SurveyMonkey survey on feedback from pairings
+
+###Store:
+* Data held in memory in User class for analysis
+* Future: Persist data in database
+
+###Extract-Transform-Load:
+* Future: Build pipeline
+
+###Analyze:
+* Future: Exploratory data analysis to understand dimensions on which data scientists vary
+* Future: Discover useful insights to report
+
+###Share:
+* Future: Build report that visualizes the users place in the universe of data scientists
+* Future: Deliver 'insights' about how the user can advance in the field
+
+###Expected Actions:
+* Future: Data Scientists can better allocate professional development time
+
+##Implementation (Benefits):
 Implementing this solution requires many Data Science skills:
 
 ###Engineering:
