@@ -1,4 +1,4 @@
-This project currently has one main section functional and one main sections planned:
+This project currently has one main section functional and one main section planned:
 
 #Pair Data Science
 This software helps a Meetup Organizer arrange an event called "Pair Data Science." Pair Data Science works as follows:
