@@ -60,3 +60,5 @@ Implementing this solution requires many Data Science skills:
 
 ###Subject Matter Expertise:
 * Requires an understanding of what insights are important to the end user
+
+If you'd like to work on the project, please reach out to Aaron - he might just mentor you :-)
