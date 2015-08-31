@@ -50,7 +50,7 @@ This software helps a data scientist assess their skills relative to other data 
 Implementing this solution requires many Data Science skills:
 
 ###Engineering:
-* Requires building a data pipeline to inject, store, and transform data
+* Requires building a data pipeline to ingest, store, and transform data
 * Building a reporting system
 * Requires contributing to an open source project
 
