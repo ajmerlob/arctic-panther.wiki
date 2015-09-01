@@ -13,7 +13,9 @@ This software helps a Meetup Organizer arrange an event called "Pair Data Scienc
 The software works by interacting with the Meetup API and SurveyMonkey API.  In particular, it pulls the list of opted-in users from Meetup and matches it with user data pulled in via SurveyMonkey.  Users that haven't taken their survey can get a reminder via Meetup message.  The software then uses some matching algorithm to assign pairs (as well as possible).  Meetup message is used to deliver the assignments.
 
 There is still a lot of room for improvement:
-* Survey data isn't persisted anywhere outside of SurveyMonkey.
+* Survey data isn't persisted anywhere outside of SurveyMonkey:
+  * Persist record of previous matches, promoting unique matches week over week
+  * Reduce number and size of API calls
 * The current matching algorithm (GeogMatcher) only considers geography.
 * Unmatched users should be assigned to a group message with all other unmatched users
 * If there is an odd number of users, the odd user out should be assigned to a group of three
